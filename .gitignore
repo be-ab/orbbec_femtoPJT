@@ -1,4 +1,5 @@
 # Byte-compiled / optimized / DLL files
+<<<<<<< HEAD
 
 # .gitignore 내용 확인/수정
 @"
@@ -38,6 +39,11 @@ recordings/
 *.so
 *.dll
 "@ > .gitignore
+=======
+__pycache__/
+*.py[codz]
+*$py.class
+>>>>>>> 606ab3f62ed039e4a8c31810fea56f30efa5ab5e
 
 # C extensions
 *.so

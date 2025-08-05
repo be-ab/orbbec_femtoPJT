@@ -1,4 +1,5 @@
 # orbbec_femtoPJT
+<<<<<<< HEAD
 orbbec_femtoPJT
 
 
@@ -278,9 +279,9 @@ SECURITY_CONFIG = {
 - **WeChat**: 기술지원 그룹 (QR 코드)
 
 ### FAQ 바로가기
-- [설치 관련 FAQ](./docs/faq/installation.md)
-- [하드웨어 문제 FAQ](./docs/faq/hardware.md)
-- [성능 최적화 FAQ](./docs/faq/performance.md)
+- [설치 관련 FAQ](./docs/faq/) 준비예정
+- [하드웨어 문제 FAQ](./docs/faq/) 준비예정
+- [성능 최적화 FAQ](./docs/faq/) 준비예정
 
 ### 정기 업데이트
 - **매주 화요일**: 버그 수정 패치
@@ -292,3 +293,6 @@ SECURITY_CONFIG = {
 - 연 2회 해커톤 개최
 - 베타 테스터 프로그램 운영
 ```
+=======
+Orbbec Femto Bolt 3D Camera Python Development
+>>>>>>> 606ab3f62ed039e4a8c31810fea56f30efa5ab5e
